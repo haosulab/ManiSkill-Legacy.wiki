@@ -1,3 +1,5 @@
+A general description of the observation can be found [here](https://github.com/haosulab/ManiSkill#observations). Below is a detailed explanation of the 'agent' vector.
+
 In `pointcloud` or `rgbd` modes, the observation dict includes a vector called `agent`, which describes robot proprioceptive data.
 In `state` mode, the observation is the concatenation of : 1) object-relevant information including pose, velocity, angular velocity of the object, as well as joint angles and joint velocities if it is an articulated object; 2) necessary task-relevant information (e.g., [the indicator of the target door/drawer](https://github.com/haosulab/ManiSkill/blob/main/mani_skill/env/open_cabinet_door_drawer.py#L195-L199)); 3) the same 'agent' vector with the one in `pointcloud` or `rgbd` modes. The function used to generate observation in 'state' mode is [here](https://github.com/haosulab/ManiSkill/blob/main/mani_skill/env/base_env.py#L471-L480).
 
