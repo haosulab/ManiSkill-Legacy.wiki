@@ -5,7 +5,7 @@ In `state` mode, the observation is the concatenation of : 1) object-relevant in
 
 Here we provide a description of the `agent` vector, which is return by `env.agent.get_state(with_controller_state=False)`. The function can be found [here](https://github.com/haosulab/ManiSkill/blob/main/mani_skill/agent/agent.py#L329-L352).
 
-In `OpenCabinetDoor` and `OpenCabinetDrawer`, where the robot has one arm: (all positions and velocities below are in the world frame)
+In `OpenCabinetDoor` and `OpenCabinetDrawer`, where the robot has one arm: (**all positions and velocities below are in the world frame**)
 ```
 fingers_pos(state[0:6]): the positions of the two fingers (3 dim per finger)
 fingers_vel(state[6:12]): the velocities of the two fingers (3 dim per finger)
